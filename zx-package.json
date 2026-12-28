@@ -4,8 +4,8 @@
   "license": "BSD-3-Clause",
   "description": "The Marked 18.4.1 Markdown parser, lexer, renderers and extensions.",
   "dependencies": {
-    "ziran/javascript": "ff1eb7668fbac62dee1a13cfa70a44122dd9c5bc",
-    "ziran/text": "bd30b7e4919ee131d0aa89a0409e5dfde138c41c"
+    "ziran/javascript": "a8965219df73df6556a7bb40f4745da2ed991d42",
+    "ziran/text": "57cf65af3b1c19c497de2c59b714f1efdf1afec9"
   },
   "entries": {
     "marked": {
